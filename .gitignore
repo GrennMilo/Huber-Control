@@ -1,0 +1,6 @@
+pymeasure/
+data_log.csv
+__pycache__/
+*.pyc
+.idea/
+.vscode/

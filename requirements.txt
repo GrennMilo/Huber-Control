@@ -1,0 +1,4 @@
+pyserial>=3.5
+PyQt5>=5.15.0
+matplotlib>=3.7.0
+pymupdf>=1.22.0
